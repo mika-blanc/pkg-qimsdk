@@ -30,6 +30,8 @@ Build-Depends:
  libqmmf-dev,
  libyaml-cpp-dev,
  libqimsdk-smartvenc-dev,
+ libtensorflow-lite-qcom-dev,
+ qairt-headers,
 Standards-Version: 4.6.2
 Homepage: https://github.com/qualcomm/qimsdk
 
@@ -92,6 +94,10 @@ Depends:
  gstreamer1.0-plugins-qimsdk-oss (= ${binary:Version}),
  gstreamer1.0-plugins-qimsdk-camsrc (= ${binary:Version}),
  gstreamer1.0-plugins-qimsdk-smartvencbin (= ${binary:Version}),
+ gstreamer1.0-plugins-qimsdk-mltflite (= ${binary:Version}),
+ gstreamer1.0-plugins-qimsdk-mlsnpe (= ${binary:Version}),
+ gstreamer1.0-plugins-qimsdk-mlqnn (= ${binary:Version}),
+ gstreamer1.0-plugins-qimsdk-mlqairt (= ${binary:Version}),
  ${misc:Depends},
 Description: Complete collection of Qualcomm GStreamer plugins
  This metapackage installs all Qualcomm GStreamer plugins, providing
@@ -256,6 +262,42 @@ Description: GStreamer plugin for video-to-tensor conversion for ML inference
  format suitable for machine learning model input. Supports various
  preprocessing operations including scaling, cropping, color space conversion,
  normalization, and ROI extraction for efficient batch processing.
+
+Package: gstreamer1.0-plugins-qimsdk-mltflite
+Section: libs
+Architecture: arm64
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ libtensorflow-lite-c-qcom2,
+Description: GStreamer plugin for Qualcomm ML: tflite.
+
+Package: gstreamer1.0-plugins-qimsdk-mlsnpe
+Section: libs
+Architecture: arm64
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ qairt-libs,
+Description: GStreamer plugin for Qualcomm ML: snpe.
+
+Package: gstreamer1.0-plugins-qimsdk-mlqnn
+Section: libs
+Architecture: arm64
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ qairt-libs,
+Description: GStreamer plugin for Qualcomm ML: qnn.
+
+Package: gstreamer1.0-plugins-qimsdk-mlqairt
+Section: libs
+Architecture: arm64
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ qairt-libs,
+Description: GStreamer plugin for Qualcomm ML: qairt.
 
 Package: gstreamer1.0-plugins-qimsdk-msgbroker
 Section: contrib/libs
