@@ -1,3 +1,10 @@
+qimsdk (2.0.2-0qcom1ubuntu1) resolute; urgency=medium
+
+  * debian: Local gbp.conf
+  * debian: Add qairt and tflite plugins
+
+ -- Michaël Blanc <michael.blanc@canonical.com>  Sat, 17 Oct 2026 02:02:34 +0200
+
 qimsdk (2.0.2-0qcom1) resolute; urgency=medium
 
   [Bala Sai Kosuri]

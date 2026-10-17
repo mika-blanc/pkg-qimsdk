@@ -1,7 +1,8 @@
 Source: qimsdk
 Section: contrib/libs
 Priority: optional
-Maintainer: Bala Sai Kosuri <bkosuri@qti.qualcomm.com>
+Maintainer: Michaël Blanc <michael.blanc@canonical.com>
+XSBC-Original-Maintainer: Bala Sai Kosuri <bkosuri@qti.qualcomm.com>
 Build-Depends:
  debhelper-compat (= 13),
  dh-cmake,
