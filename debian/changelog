@@ -1,3 +1,9 @@
+qimsdk (2.0.4-0qcom2) resolute; urgency=medium
+
+  * d/patches: Add 0001-gst-sample-app-setting-overlay-as-false.patch
+
+ -- Bala Sai Kosuri <bkosuri@qti.qualcomm.com>  Fri, 27 Nov 2026 14:52:20 +0530
+
 qimsdk (2.0.4-0qcom1) resolute; urgency=medium
 
   [Bala Sai Kosuri]
