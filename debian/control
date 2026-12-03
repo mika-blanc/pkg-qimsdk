@@ -266,7 +266,7 @@ Description: GStreamer plugin for video-to-tensor conversion for ML inference
  normalization, and ROI extraction for efficient batch processing.
 
 Package: gstreamer1.0-plugins-qimsdk-mltflite
-Section: libs
+Section: contrib/libs
 Architecture: arm64
 Depends:
  ${shlibs:Depends},
@@ -275,7 +275,7 @@ Depends:
 Description: GStreamer plugin for Qualcomm ML: tflite.
 
 Package: gstreamer1.0-plugins-qimsdk-mlsnpe
-Section: libs
+Section: contrib/libs
 Architecture: arm64
 Depends:
  ${shlibs:Depends},
@@ -284,7 +284,7 @@ Depends:
 Description: GStreamer plugin for Qualcomm ML: snpe.
 
 Package: gstreamer1.0-plugins-qimsdk-mlqnn
-Section: libs
+Section: contrib/libs
 Architecture: arm64
 Depends:
  ${shlibs:Depends},
@@ -293,7 +293,7 @@ Depends:
 Description: GStreamer plugin for Qualcomm ML: qnn.
 
 Package: gstreamer1.0-plugins-qimsdk-mlqairt
-Section: libs
+Section: contrib/libs
 Architecture: arm64
 Depends:
  ${shlibs:Depends},
