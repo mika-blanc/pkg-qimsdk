@@ -1,3 +1,9 @@
+qimsdk (2.0.4-0qcom2ubuntu1) resolute; urgency=medium
+
+  * debian: Fix ML plugins packages section in d/control
+
+ -- Michaël Blanc <michael.blanc@canonical.com>  Thu, 03 Dec 2026 15:38:33 +0100
+
 qimsdk (2.0.4-0qcom2) resolute; urgency=medium
 
   * d/patches: Add 0001-gst-sample-app-setting-overlay-as-false.patch
